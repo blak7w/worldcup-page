@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إحصائيات كأس العالم FIFA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <h2>🏆 كأس العالم</h2>
+      <div class="links">
+        <a href="#stats">الإحصائيات</a>
+        <a href="#champions">الأبطال</a>
+        <a href="#timeline">السجل</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <p class="tag">من 1930 إلى الآن</p>
+      <h1>لوحة إحصائيات بطولة كأس العالم</h1>
+      <p>موقع تفاعلي يعرض تاريخ البطولة، أكثر المنتخبات تتويجًا، الدول المستضيفة، وسجل النهائيات.</p>
+      <button onclick="scrollToSection('stats')">استكشف الأرقام</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="stats" class="cards-section">
+      <h2>أرقام سريعة</h2>
+      <div class="cards">
+        <article class="card"><span id="editions">0</span><p>نسخة مكتملة حتى 2022</p></article>
+        <article class="card"><span id="winnersCount">0</span><p>منتخبات فازت باللقب</p></article>
+        <article class="card"><span id="brazilTitles">0</span><p>ألقاب البرازيل، الأكثر تتويجًا</p></article>
+        <article class="card"><span id="currentEdition">0</span><p>نسخة 2026 الجارية</p></article>
+      </div>
+      <p class="note">ملاحظة: نسخة 2026 جارية، لذلك لا تُحتسب ضمن سجل الأبطال المكتمل حتى نهاية البطولة.</p>
+    </section>
+
+    <section id="champions" class="chart-section">
+      <div class="section-title">
+        <h2>ترتيب المنتخبات حسب عدد الألقاب</h2>
+        <input id="searchInput" type="search" placeholder="ابحث عن منتخب..." />
+      </div>
+      <div id="titlesChart" class="bars"></div>
+    </section>
+
+    <section class="info-grid">
+      <article>
+        <h3>أكثر منتخب تتويجًا</h3>
+        <p>البرازيل تتصدر تاريخ كأس العالم بخمسة ألقاب، وهي من أبرز رموز البطولة عالميًا.</p>
+      </article>
+      <article>
+        <h3>أبطال متعددون</h3>
+        <p>ثمانية منتخبات فقط نجحت في الفوز بكأس العالم: البرازيل، ألمانيا، إيطاليا، الأرجنتين، فرنسا، أوروجواي، إنجلترا، وإسبانيا.</p>
+      </article>
+      <article>
+        <h3>نظام 2026</h3>
+        <p>كأس العالم 2026 هي النسخة رقم 23، والأولى بمشاركة 48 منتخبًا وباستضافة مشتركة بين كندا والمكسيك والولايات المتحدة.</p>
+      </article>
+    </section>
+
+    <section id="timeline" class="table-section">
+      <h2>سجل النهائيات والأبطال</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>السنة</th>
+              <th>المستضيف</th>
+              <th>البطل</th>
+              <th>الوصيف</th>
+              <th>النتيجة</th>
+            </tr>
+          </thead>
+          <tbody id="winnersTable"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>صُمم باستخدام HTML وCSS وJavaScript — بيانات تاريخية حتى 2022 مع إشارة إلى نسخة 2026 الجارية.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
